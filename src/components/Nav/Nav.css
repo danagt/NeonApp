@@ -1,0 +1,98 @@
+.nav {
+  display: flex;
+  justify-content: space-around;
+  grid-template-columns: 1fr auto 1fr; /* logo | links | carrito */
+  align-items: center;
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.nav-inner {
+  max-width: 1000px;
+  margin: 0;
+  padding: 0 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* espacio entre imagen y texto */
+}
+
+.nav-logo-img {
+  max-height: 100px;  /* 🔹 más pequeño y parejo */
+  width: auto;
+  border-radius: 50%; /* 🔹 redondo si la imagen lo permite */
+  object-fit: cover;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #c92f81;
+  font-weight: bold;
+}
+
+/* Carrito con mas estilo */
+.nav-cart {
+  position: relative;
+  justify-self: end;
+  background: linear-gradient(135deg, #c92f81, #d387af);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 8px 16px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(235, 84, 159, 0.6);
+}
+
+/* 🔹 Responsive (pantallas chicas) */
+  @media (max-width: 768px) {
+  .nav {
+    grid-template-columns: 1fr; /* logo arriba, resto abajo */
+    text-align: center;
+  }
+
+  .nav-logo-img {
+    margin: 0 auto;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .nav-cart {
+    margin-top: 10px;
+  }
+}

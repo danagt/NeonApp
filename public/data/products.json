@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nombre": "Gato & Perro",
+    "precio": 20,
+    "imagen": "/img/Cat-Dog.png",
+    "descripcion": "Cartel 40x40cm.\nCarteles de neon decorativos.\nExcelentes para ponerle onda a tu espacio.\nEl color puede variar segun stock disponible.\nConsulta antes de ofertar.\n—> HACEMOS DISEÑOS A PEDIDO <—",
+    "link": "/producto/1"
+  },
+  {
+    "id": 2,
+    "nombre": "Planeta",
+    "precio": 35,
+    "imagen": "/img/Planet.png",
+    "descripcion": "Cartel 40x30cm",
+    "link": "/producto/2"
+  },
+  {
+    "id": 3,
+    "nombre": "Rayo con nube",
+    "precio": 10,
+    "imagen": "/img/Thunder-Cloud.png",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/3"
+  },
+    {
+    "id": 4,
+    "nombre": "Café",
+    "precio": 20,
+    "imagen": "/img/coffe-shop.jpg",
+    "descripcion": "Cartel 40x40cm ",
+    "link": "/producto/4"
+  },
+  {
+    "id": 5,
+    "nombre": "Indicador de Baños",
+    "precio": 35,
+    "imagen": "/img/pareja-baños.jpg",
+    "descripcion": "Cartel 40x30cm",
+    "link": "/producto/5"
+  },
+  {
+    "id": 6,
+    "nombre": "Pikachu",
+    "precio": 10,
+    "imagen": "/img/pikachu.png",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/6"
+  },
+  {
+    "id": 7,
+    "nombre": "Rolling Stones",
+    "precio": 10,
+    "imagen": "/img/lengua-rolling-stones.png",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/7"
+  },
+  {
+    "id": 8,
+    "nombre": "Joystick",
+    "precio": 10,
+    "imagen": "/img/joystick.png",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/8"
+  },
+  {
+    "id": 9,
+    "nombre": "Open",
+    "precio": 10,
+    "imagen": "/img/open.png",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/9"
+  },
+  {
+    "id": 10,
+    "nombre": "Frases",
+    "precio": 10,
+    "imagen": "/img/frases.png",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/10"
+  },
+  {
+    "id": 11,
+    "nombre": "Frases",
+    "precio": 10,
+    "imagen": "/img/frases2.png",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/11"
+  },
+  {
+    "id": 12,
+    "nombre": "Silencio",
+    "precio": 10,
+    "imagen": "/img/silencio.jpeg",
+    "descripcion": "Cartel 60x40cm.",
+    "link": "/producto/12"
+  }
+]

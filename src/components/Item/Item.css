@@ -1,0 +1,56 @@
+.item-card {
+  width: 100%;
+  max-width: 280px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Imagen uniforme */
+.item-img {
+  width: 100%;
+  height: 230px; /* altura fija */
+  object-fit: cover; /* recorta sin deformar */
+  border-radius: 4px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.item-title {
+  font-size: 1.2rem;
+  margin: 8px 0;
+}
+
+.item-price {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.item-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.item-actions button {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.item-actions button:hover {
+  background: #c92f81;
+}
